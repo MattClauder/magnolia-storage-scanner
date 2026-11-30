@@ -769,8 +769,10 @@ def main():
         {"name": "Public Storage (FM 1488)",
          "url": "https://www.publicstorage.com/self-storage-tx-magnolia/2360.html",
          "scraper": lambda u: scrape_public_storage(u, "Public Storage (FM 1488)"),
-         # 2026-11-03: 10x28 is gone; the 10x30 slot is now a 12x24 rollup-door unit.
-         "notes": "Non-standard sizes; closest drive-up equivalents shown at in-store rent (online price is lower). 10x30 = 12x24 rollup-door unit; uncovered vehicle parking excluded. Admin fee: $29.",
+         # 2026-11-03: 10x28 was gone and the 10x30 slot was a 12x24 rollup-door unit.
+         # 2026-11-29: the 10x28 ($150 in-store) is back and wins the slot, so the note
+         # names both candidates instead of only one.
+         "notes": "Non-standard sizes; closest drive-up equivalents shown at in-store rent (online price is lower). 10x30 = cheapest rollup-door unit of 270-330 sq ft (10x28 or 12x24, whichever is listed); bay-door bays and uncovered vehicle parking excluded. Admin fee: $29.",
          # PS swaps this facility's web offer every week or two (50% off 4 months in
          # Oct, ~25% off + $1/2nd-month-free on Nov 3, 50% off again Nov 9), so a
          # specific figure here goes stale. Describe the structure; the promo column
