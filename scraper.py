@@ -787,7 +787,9 @@ def main():
          # listed, so they do not need a rewrite each time it comes and goes.
          # 2026-11-16: a drive-up rollup-door 10x10 ($77 in-store) appeared and the
          # 10x20 ($147) returned, so the note no longer names only the 10x20.
-         "notes": "Most enclosed units are climate-controlled interior; drive-up rollup-door units (10x10, 10x20) are listed at times and count when they are (in-store rent shown). The drive-up 10x25 falls between tracked sizes and the drive-up 10x30 is a bay-door RV/boat bay (both excluded). Admin fee: $29.",
+         # 2026-11-30: a drive-up rollup-door 10x15 ($115) appeared too, so the note
+         # names no sizes and stays true as units come and go.
+         "notes": "Most enclosed units are climate-controlled interior; drive-up rollup-door units are listed at times and count when they are (in-store rent shown). The drive-up 10x25 falls between tracked sizes and the drive-up 10x30 is a bay-door RV/boat bay (both excluded). Admin fee: $29.",
          "promoNote": "Online-only discount (offer changes often), then in-store rent; $29 admin fee"},
         {"name": "SmartStop Self Storage",
          "url": "https://smartstopselfstorage.com/find-storage/tx/magnolia/32620-fm-2978",
