@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03 17:14 UTC",
+  "lastUpdated": "2026-12-04 09:34 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-03 17:13 UTC",
+      "lastVerified": "2026-12-04 09:34 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -76,10 +76,10 @@
         "10x10": 57,
         "10x15": 75,
         "10x20": 105,
-        "10x30": 154
+        "10x30": 134
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-03 17:13 UTC",
+      "lastVerified": "2026-12-04 09:34 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 24,
@@ -102,15 +102,14 @@
           "unit": "10x19"
         },
         "10x30": {
-          "regular": 154,
-          "promo": 77,
-          "unit": "12x24"
+          "regular": 134,
+          "promo": 67,
+          "unit": "10x28"
         }
       },
       "promoNote": "Online-only discount for months 1-4 (offer changes often; promo column shows the current online price), then in-store rent; $29 admin fee",
       "flags": {
         "5x10": [
-          "moved -25% since last run (was $32)",
           "49% below the $47 median for 5x10"
         ]
       }
@@ -141,7 +140,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-03 17:13 UTC",
+      "lastVerified": "2026-12-04 09:34 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 77,
@@ -200,7 +199,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-03 17:13 UTC"
+      "lastVerified": "2026-12-04 09:34 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -228,7 +227,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-03 17:13 UTC",
+      "lastVerified": "2026-12-04 09:34 UTC",
       "pricingFull": {}
     },
     {
@@ -306,17 +305,17 @@
       "notes": "Locally owned. 50% off first 3 months promo. Drive-up units with power.",
       "pricing": {
         "5x10": null,
-        "10x10": 75,
+        "10x10": 50,
         "10x15": null,
         "10x20": 175,
         "10x30": 237
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-03 17:14 UTC",
+      "lastVerified": "2026-12-04 09:34 UTC",
       "pricingFull": {
         "10x10": {
-          "regular": 75,
-          "promo": 38
+          "regular": 50,
+          "promo": 25
         },
         "10x30": {
           "regular": 237,
@@ -327,7 +326,12 @@
           "promo": 88
         }
       },
-      "promoNote": "Promo is 50% off first 3 months; regular rate applies after"
+      "promoNote": "Promo is 50% off first 3 months; regular rate applies after",
+      "flags": {
+        "10x10": [
+          "moved -33% since last run (was $75)"
+        ]
+      }
     },
     {
       "name": "Storage King USA",
@@ -9577,7 +9581,68 @@
           "10x30": 237
         }
       }
+    },
+    {
+      "date": "2026-12-04",
+      "my": {
+        "5x10": 47,
+        "10x10": 75,
+        "10x15": 125,
+        "10x20": 165,
+        "10x30": 280
+      },
+      "facilities": {
+        "Lockaway Storage": {
+          "5x10": 29,
+          "10x10": 56,
+          "10x15": 105,
+          "10x20": 146,
+          "10x30": 209
+        },
+        "Public Storage (FM 1488)": {
+          "5x10": 24,
+          "10x10": 57,
+          "10x15": 75,
+          "10x20": 105,
+          "10x30": 134
+        },
+        "Public Storage (FM 2978)": {
+          "5x10": null,
+          "10x10": 77,
+          "10x15": 113,
+          "10x20": 140,
+          "10x30": null
+        },
+        "SmartStop Self Storage": {
+          "5x10": 47,
+          "10x10": null,
+          "10x15": 132,
+          "10x20": 175,
+          "10x30": null
+        },
+        "Honea Egypt Self Storage": {
+          "5x10": null,
+          "10x10": null,
+          "10x15": null,
+          "10x20": null,
+          "10x30": null
+        },
+        "Montgomery Self Storage": {
+          "5x10": 55,
+          "10x10": 70,
+          "10x15": 140,
+          "10x20": 150,
+          "10x30": 250
+        },
+        "Woodlands Storage & Office": {
+          "5x10": null,
+          "10x10": 50,
+          "10x15": null,
+          "10x20": 175,
+          "10x30": 237
+        }
+      }
     }
   ],
-  "flagCount": 2
+  "flagCount": 3
 }
