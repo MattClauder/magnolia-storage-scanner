@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 05:41 UTC",
+  "lastUpdated": "2026-12-11 23:11 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-11 05:41 UTC",
+      "lastVerified": "2026-12-11 23:11 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -79,7 +79,7 @@
         "10x30": 127
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-11 05:41 UTC",
+      "lastVerified": "2026-12-11 23:11 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 28,
@@ -107,12 +107,7 @@
           "unit": "10x28"
         }
       },
-      "promoNote": "Online-only discount for months 1-4 (offer changes often; promo column shows the current online price), then in-store rent; $29 admin fee",
-      "flags": {
-        "10x30": [
-          "46% below the $237 median for 10x30"
-        ]
-      }
+      "promoNote": "Online-only discount for months 1-4 (offer changes often; promo column shows the current online price), then in-store rent; $29 admin fee"
     },
     {
       "name": "Public Storage (FM 2978)",
@@ -135,22 +130,17 @@
       "pricing": {
         "5x10": null,
         "10x10": 72,
-        "10x15": 113,
+        "10x15": null,
         "10x20": 139,
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-11 05:41 UTC",
+      "lastVerified": "2026-12-11 23:11 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 72,
           "promo": 58,
           "unit": "10x10"
-        },
-        "10x15": {
-          "regular": 113,
-          "promo": 90,
-          "unit": "10x15"
         },
         "10x20": {
           "regular": 139,
@@ -199,7 +189,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-11 05:41 UTC"
+      "lastVerified": "2026-12-11 23:11 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -227,7 +217,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-11 05:41 UTC",
+      "lastVerified": "2026-12-11 23:11 UTC",
       "pricingFull": {}
     },
     {
@@ -308,22 +298,22 @@
         "10x10": 50,
         "10x15": null,
         "10x20": 175,
-        "10x30": 237
+        "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-11 05:41 UTC",
+      "lastVerified": "2026-12-11 23:11 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
           "promo": 25
         },
-        "10x30": {
-          "regular": 237,
-          "promo": 118
-        },
         "10x20": {
           "regular": 175,
           "promo": 88
+        },
+        "10x30": {
+          "regular": 225,
+          "promo": 112
         }
       },
       "promoNote": "Promo is 50% off first 3 months; regular rate applies after"
@@ -10031,7 +10021,7 @@
         "Public Storage (FM 2978)": {
           "5x10": null,
           "10x10": 72,
-          "10x15": 113,
+          "10x15": null,
           "10x20": 139,
           "10x30": null
         },
@@ -10061,10 +10051,10 @@
           "10x10": 50,
           "10x15": null,
           "10x20": 175,
-          "10x30": 237
+          "10x30": 225
         }
       }
     }
   ],
-  "flagCount": 2
+  "flagCount": 1
 }
