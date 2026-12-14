@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13 21:14 UTC",
+  "lastUpdated": "2026-12-14 13:38 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-13 21:13 UTC",
+      "lastVerified": "2026-12-14 13:37 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -73,13 +73,13 @@
       "notes": "Non-standard sizes; closest drive-up equivalents shown at in-store rent (online price is lower). 10x30 = cheapest rollup-door unit of 270-330 sq ft (10x28 or 12x24, whichever is listed); bay-door bays and uncovered vehicle parking excluded. Admin fee: $29.",
       "pricing": {
         "5x10": 28,
-        "10x10": 59,
+        "10x10": 50,
         "10x15": 82,
         "10x20": 96,
         "10x30": 127
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-13 21:13 UTC",
+      "lastVerified": "2026-12-14 13:37 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 28,
@@ -87,9 +87,9 @@
           "unit": "5x9"
         },
         "10x10": {
-          "regular": 59,
-          "promo": 30,
-          "unit": "7x14"
+          "regular": 50,
+          "promo": 25,
+          "unit": "8x14"
         },
         "10x15": {
           "regular": 82,
@@ -135,7 +135,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-13 21:13 UTC",
+      "lastVerified": "2026-12-14 13:37 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 72,
@@ -189,7 +189,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-13 21:13 UTC"
+      "lastVerified": "2026-12-14 13:37 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -217,7 +217,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-13 21:13 UTC",
+      "lastVerified": "2026-12-14 13:38 UTC",
       "pricingFull": {}
     },
     {
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-13 21:14 UTC",
+      "lastVerified": "2026-12-14 13:38 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
@@ -10136,6 +10136,67 @@
         "Public Storage (FM 1488)": {
           "5x10": 28,
           "10x10": 59,
+          "10x15": 82,
+          "10x20": 96,
+          "10x30": 127
+        },
+        "Public Storage (FM 2978)": {
+          "5x10": null,
+          "10x10": 72,
+          "10x15": null,
+          "10x20": 139,
+          "10x30": null
+        },
+        "SmartStop Self Storage": {
+          "5x10": 47,
+          "10x10": null,
+          "10x15": 132,
+          "10x20": 175,
+          "10x30": null
+        },
+        "Honea Egypt Self Storage": {
+          "5x10": null,
+          "10x10": null,
+          "10x15": null,
+          "10x20": null,
+          "10x30": null
+        },
+        "Montgomery Self Storage": {
+          "5x10": 55,
+          "10x10": 70,
+          "10x15": 140,
+          "10x20": 150,
+          "10x30": 250
+        },
+        "Woodlands Storage & Office": {
+          "5x10": null,
+          "10x10": 50,
+          "10x15": null,
+          "10x20": 175,
+          "10x30": 225
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "my": {
+        "5x10": 47,
+        "10x10": 75,
+        "10x15": 125,
+        "10x20": 165,
+        "10x30": 280
+      },
+      "facilities": {
+        "Lockaway Storage": {
+          "5x10": 29,
+          "10x10": 56,
+          "10x15": 105,
+          "10x20": 146,
+          "10x30": 209
+        },
+        "Public Storage (FM 1488)": {
+          "5x10": 28,
+          "10x10": 50,
           "10x15": 82,
           "10x20": 96,
           "10x30": 127
