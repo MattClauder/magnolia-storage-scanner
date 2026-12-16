@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 05:51 UTC",
+  "lastUpdated": "2026-12-16 16:59 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-16 05:51 UTC",
+      "lastVerified": "2026-12-16 16:58 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -72,38 +72,38 @@
       ],
       "notes": "Non-standard sizes; closest drive-up equivalents shown at in-store rent (online price is lower). 10x30 = cheapest rollup-door unit of 270-330 sq ft (10x28 or 12x24, whichever is listed); bay-door bays and uncovered vehicle parking excluded. Admin fee: $29.",
       "pricing": {
-        "5x10": 28,
-        "10x10": 50,
-        "10x15": 82,
-        "10x20": 96,
-        "10x30": 127
+        "5x10": 26,
+        "10x10": 57,
+        "10x15": 94,
+        "10x20": 105,
+        "10x30": 134
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-16 05:51 UTC",
+      "lastVerified": "2026-12-16 16:58 UTC",
       "pricingFull": {
         "5x10": {
-          "regular": 28,
-          "promo": 14,
+          "regular": 26,
+          "promo": 13,
           "unit": "5x9"
         },
         "10x10": {
-          "regular": 50,
-          "promo": 25,
+          "regular": 57,
+          "promo": 29,
           "unit": "8x14"
         },
         "10x15": {
-          "regular": 82,
-          "promo": 41,
+          "regular": 94,
+          "promo": 47,
           "unit": "10x15"
         },
         "10x20": {
-          "regular": 96,
-          "promo": 48,
+          "regular": 105,
+          "promo": 53,
           "unit": "10x19"
         },
         "10x30": {
-          "regular": 127,
-          "promo": 64,
+          "regular": 134,
+          "promo": 67,
           "unit": "10x28"
         }
       },
@@ -129,22 +129,22 @@
       "notes": "Most enclosed units are climate-controlled interior; drive-up rollup-door units are listed at times and count when they are (in-store rent shown). The drive-up 10x25 falls between tracked sizes and the drive-up 10x30 is a bay-door RV/boat bay (both excluded). Admin fee: $29.",
       "pricing": {
         "5x10": null,
-        "10x10": 72,
+        "10x10": 74,
         "10x15": null,
-        "10x20": 139,
+        "10x20": 133,
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-16 05:51 UTC",
+      "lastVerified": "2026-12-16 16:58 UTC",
       "pricingFull": {
         "10x10": {
-          "regular": 72,
-          "promo": 58,
+          "regular": 74,
+          "promo": 59,
           "unit": "10x10"
         },
         "10x20": {
-          "regular": 139,
-          "promo": 111,
+          "regular": 133,
+          "promo": 106,
           "unit": "10x20"
         }
       },
@@ -189,7 +189,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-16 05:51 UTC"
+      "lastVerified": "2026-12-16 16:58 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -217,7 +217,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-16 05:51 UTC",
+      "lastVerified": "2026-12-16 16:59 UTC",
       "pricingFull": {}
     },
     {
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-16 05:51 UTC",
+      "lastVerified": "2026-12-16 16:59 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
@@ -10317,17 +10317,17 @@
           "10x30": 209
         },
         "Public Storage (FM 1488)": {
-          "5x10": 28,
-          "10x10": 50,
-          "10x15": 82,
-          "10x20": 96,
-          "10x30": 127
+          "5x10": 26,
+          "10x10": 57,
+          "10x15": 94,
+          "10x20": 105,
+          "10x30": 134
         },
         "Public Storage (FM 2978)": {
           "5x10": null,
-          "10x10": 72,
+          "10x10": 74,
           "10x15": null,
-          "10x20": 139,
+          "10x20": 133,
           "10x30": null
         },
         "SmartStop Self Storage": {
