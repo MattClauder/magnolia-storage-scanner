@@ -401,7 +401,12 @@ def scrape_lockaway(url):
         starting = LOCKAWAY_STARTING_RE.search(card)
         if starting and LOCKAWAY_INSTORE_RE.search(card) and not LOCKAWAY_PROMO_RE.search(card):
             regular, promo = round(float(starting.group(1))), None
-        if mapped not in size_prices or regular < size_prices[mapped]:
+        # 2026-12-14: on a tie in regular rate, keep the card that has a promo.
+        # 10x20 had "In-Store $195 / Starting at $146" (no promo) and a multi-door
+        # "Online $146 / Promo Rate $88"; first-seen won, so the $88 promo was lost.
+        tie_with_promo = (mapped in size_prices and regular == size_prices[mapped]
+                          and promo is not None and size_full[mapped]["promo"] is None)
+        if mapped not in size_prices or regular < size_prices[mapped] or tie_with_promo:
             size_prices[mapped] = regular
             size_full[mapped] = {"regular": regular, "promo": promo}
 
