@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 13:59 UTC",
+  "lastUpdated": "2026-12-30 21:10 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:58 UTC",
+      "lastVerified": "2026-12-30 21:10 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -74,12 +74,12 @@
       "pricing": {
         "5x10": 33,
         "10x10": 70,
-        "10x15": 100,
+        "10x15": 103,
         "10x20": 144,
         "10x30": 172
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:58 UTC",
+      "lastVerified": "2026-12-30 21:10 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 33,
@@ -92,9 +92,9 @@
           "unit": "7x14"
         },
         "10x15": {
-          "regular": 100,
-          "promo": 50,
-          "unit": "7x19"
+          "regular": 103,
+          "promo": 52,
+          "unit": "7.5x19"
         },
         "10x20": {
           "regular": 144,
@@ -135,7 +135,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:58 UTC",
+      "lastVerified": "2026-12-30 21:10 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 73,
@@ -194,7 +194,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-30 13:58 UTC"
+      "lastVerified": "2026-12-30 21:10 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -222,7 +222,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:58 UTC",
+      "lastVerified": "2026-12-30 21:10 UTC",
       "pricingFull": {}
     },
     {
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:59 UTC",
+      "lastVerified": "2026-12-30 21:10 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
@@ -11173,7 +11173,7 @@
         "Public Storage (FM 1488)": {
           "5x10": 33,
           "10x10": 70,
-          "10x15": 100,
+          "10x15": 103,
           "10x20": 144,
           "10x30": 172
         },
