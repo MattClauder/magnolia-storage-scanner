@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 05:54 UTC",
+  "lastUpdated": "2026-12-31 14:14 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 05:54 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -79,7 +79,7 @@
         "10x30": 172
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 05:54 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 33,
@@ -135,7 +135,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 05:54 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 73,
@@ -194,7 +194,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-31 05:54 UTC"
+      "lastVerified": "2026-12-31 14:14 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -222,7 +222,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 05:54 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {}
     },
     {
@@ -250,7 +250,7 @@
         "10x30": 250
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-30 13:59 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 55,
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 05:54 UTC",
+      "lastVerified": "2026-12-31 14:14 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
