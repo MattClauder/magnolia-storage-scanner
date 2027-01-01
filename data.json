@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 06:20 UTC",
+  "lastUpdated": "2027-01-01 17:15 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2027-01-01 06:20 UTC",
+      "lastVerified": "2027-01-01 17:14 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -72,38 +72,38 @@
       ],
       "notes": "Non-standard sizes; closest drive-up equivalents shown at in-store rent (online price is lower). 10x30 = cheapest rollup-door unit of 270-330 sq ft (10x28 or 12x24, whichever is listed); bay-door bays and uncovered vehicle parking excluded. Admin fee: $29.",
       "pricing": {
-        "5x10": 33,
-        "10x10": 70,
-        "10x15": 100,
-        "10x20": 144,
-        "10x30": 172
+        "5x10": 34,
+        "10x10": 74,
+        "10x15": 105,
+        "10x20": 151,
+        "10x30": 180
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2027-01-01 06:20 UTC",
+      "lastVerified": "2027-01-01 17:14 UTC",
       "pricingFull": {
         "5x10": {
-          "regular": 33,
+          "regular": 34,
           "promo": 17,
           "unit": "5x9"
         },
         "10x10": {
-          "regular": 70,
-          "promo": 35,
+          "regular": 74,
+          "promo": 37,
           "unit": "7x14"
         },
         "10x15": {
-          "regular": 100,
-          "promo": 50,
+          "regular": 105,
+          "promo": 53,
           "unit": "7x19"
         },
         "10x20": {
-          "regular": 144,
-          "promo": 72,
+          "regular": 151,
+          "promo": 76,
           "unit": "10x19"
         },
         "10x30": {
-          "regular": 172,
-          "promo": 86,
+          "regular": 180,
+          "promo": 90,
           "unit": "10x28"
         }
       },
@@ -135,7 +135,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2027-01-01 06:20 UTC",
+      "lastVerified": "2027-01-01 17:14 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 73,
@@ -194,7 +194,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2027-01-01 06:20 UTC"
+      "lastVerified": "2027-01-01 17:14 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -222,7 +222,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2027-01-01 06:20 UTC",
+      "lastVerified": "2027-01-01 17:15 UTC",
       "pricingFull": {}
     },
     {
@@ -250,7 +250,7 @@
         "10x30": 250
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 14:14 UTC",
+      "lastVerified": "2027-01-01 17:15 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 55,
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2027-01-01 06:20 UTC",
+      "lastVerified": "2027-01-01 17:15 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
@@ -11293,11 +11293,11 @@
           "10x30": 209
         },
         "Public Storage (FM 1488)": {
-          "5x10": 33,
-          "10x10": 70,
-          "10x15": 100,
-          "10x20": 144,
-          "10x30": 172
+          "5x10": 34,
+          "10x10": 74,
+          "10x15": 105,
+          "10x20": 151,
+          "10x30": 180
         },
         "Public Storage (FM 2978)": {
           "5x10": null,
