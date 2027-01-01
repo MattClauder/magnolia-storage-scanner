@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 21:17 UTC",
+  "lastUpdated": "2027-01-01 06:20 UTC",
   "competitors": [
     {
       "name": "Lockaway Storage",
@@ -28,7 +28,7 @@
         "10x30": 209
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 21:17 UTC",
+      "lastVerified": "2027-01-01 06:20 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 29,
@@ -74,12 +74,12 @@
       "pricing": {
         "5x10": 33,
         "10x10": 70,
-        "10x15": 103,
+        "10x15": 100,
         "10x20": 144,
         "10x30": 172
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 21:17 UTC",
+      "lastVerified": "2027-01-01 06:20 UTC",
       "pricingFull": {
         "5x10": {
           "regular": 33,
@@ -92,9 +92,9 @@
           "unit": "7x14"
         },
         "10x15": {
-          "regular": 103,
-          "promo": 52,
-          "unit": "7.5x19"
+          "regular": 100,
+          "promo": 50,
+          "unit": "7x19"
         },
         "10x20": {
           "regular": 144,
@@ -135,7 +135,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 21:17 UTC",
+      "lastVerified": "2027-01-01 06:20 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 73,
@@ -194,7 +194,7 @@
           "promo": 88
         }
       },
-      "lastVerified": "2026-12-31 21:17 UTC"
+      "lastVerified": "2027-01-01 06:20 UTC"
     },
     {
       "name": "Honea Egypt Self Storage",
@@ -222,7 +222,7 @@
         "10x30": null
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 21:17 UTC",
+      "lastVerified": "2027-01-01 06:20 UTC",
       "pricingFull": {}
     },
     {
@@ -301,7 +301,7 @@
         "10x30": 225
       },
       "scrapeStatus": "ok",
-      "lastVerified": "2026-12-31 21:17 UTC",
+      "lastVerified": "2027-01-01 06:20 UTC",
       "pricingFull": {
         "10x10": {
           "regular": 50,
@@ -11235,6 +11235,67 @@
           "5x10": 33,
           "10x10": 70,
           "10x15": 103,
+          "10x20": 144,
+          "10x30": 172
+        },
+        "Public Storage (FM 2978)": {
+          "5x10": null,
+          "10x10": 73,
+          "10x15": 116,
+          "10x20": 139,
+          "10x30": null
+        },
+        "SmartStop Self Storage": {
+          "5x10": 47,
+          "10x10": null,
+          "10x15": 132,
+          "10x20": 175,
+          "10x30": null
+        },
+        "Honea Egypt Self Storage": {
+          "5x10": null,
+          "10x10": null,
+          "10x15": null,
+          "10x20": null,
+          "10x30": null
+        },
+        "Montgomery Self Storage": {
+          "5x10": 55,
+          "10x10": 70,
+          "10x15": 140,
+          "10x20": 150,
+          "10x30": 250
+        },
+        "Woodlands Storage & Office": {
+          "5x10": null,
+          "10x10": 50,
+          "10x15": null,
+          "10x20": 175,
+          "10x30": 225
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "my": {
+        "5x10": 47,
+        "10x10": 75,
+        "10x15": 128,
+        "10x20": 165,
+        "10x30": 280
+      },
+      "facilities": {
+        "Lockaway Storage": {
+          "5x10": 29,
+          "10x10": 56,
+          "10x15": 105,
+          "10x20": 146,
+          "10x30": 209
+        },
+        "Public Storage (FM 1488)": {
+          "5x10": 33,
+          "10x10": 70,
+          "10x15": 100,
           "10x20": 144,
           "10x30": 172
         },
